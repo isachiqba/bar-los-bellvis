@@ -65,11 +65,11 @@ export const bar = {
   // dias: 0 = domingo … 6 = sábado. Sin turnos = cerrado
   horario: [
     {
-      etiqueta: { es: 'Lunes, miércoles y jueves', en: 'Monday, Wednesday & Thursday' },
-      dias: [1, 3, 4],
+      etiqueta: { es: 'Martes, miércoles y jueves', en: 'Tuesday, Wednesday & Thursday' },
+      dias: [2, 3, 4],
       turnos: ['8:30 – 14:00', '17:30 – 21:00'],
     },
-    { etiqueta: { es: 'Martes', en: 'Tuesday' }, dias: [2], turnos: [] },
+    { etiqueta: { es: 'Lunes', en: 'Monday' }, dias: [1], turnos: [] },
     {
       etiqueta: { es: 'Viernes a domingo', en: 'Friday to Sunday' },
       dias: [5, 6, 0],
