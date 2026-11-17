@@ -71,9 +71,14 @@ export const bar = {
     },
     { etiqueta: { es: 'Lunes', en: 'Monday' }, dias: [1], turnos: [] },
     {
-      etiqueta: { es: 'Viernes a domingo', en: 'Friday to Sunday' },
-      dias: [5, 6, 0],
+      etiqueta: { es: 'Viernes y sábado', en: 'Friday & Saturday' },
+      dias: [5, 6],
       turnos: ['8:30 – 14:00', '17:30 – 23:00'],
+    },
+    {
+      etiqueta: { es: 'Domingo', en: 'Sunday' },
+      dias: [0],
+      turnos: ['8:30 – 15:00'],
     },
   ],
 }
