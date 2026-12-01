@@ -67,13 +67,13 @@ export const bar = {
     {
       etiqueta: { es: 'Martes, miércoles y jueves', en: 'Tuesday, Wednesday & Thursday' },
       dias: [2, 3, 4],
-      turnos: ['8:30 – 14:00', '17:30 – 21:00'],
+      turnos: ['8:30 – 14:00', '18:30 – 21:00'],
     },
     { etiqueta: { es: 'Lunes', en: 'Monday' }, dias: [1], turnos: [] },
     {
       etiqueta: { es: 'Viernes y sábado', en: 'Friday & Saturday' },
       dias: [5, 6],
-      turnos: ['8:30 – 14:00', '17:30 – 23:00'],
+      turnos: ['8:30 – 14:00', '18:30 – 23:00'],
     },
     {
       etiqueta: { es: 'Domingo', en: 'Sunday' },
