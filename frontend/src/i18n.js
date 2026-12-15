@@ -22,6 +22,11 @@ const textos = {
       activarSonido: 'Activar el sonido de Halloween',
       silenciar: 'Silenciar el sonido de Halloween',
     },
+    navidad: {
+      banner: 'Feliz Navidad: os esperamos en Los Bellvís',
+      noche: 'Espíritu navideño',
+      celebrar: 'Ven a celebrarlo',
+    },
     pie: {
       sub: 'Bar · Benissuera, Valencia',
       contacto: 'Contacto',
@@ -122,6 +127,11 @@ const textos = {
       ambiente: 'Sound',
       activarSonido: 'Turn on the Halloween sound',
       silenciar: 'Mute the Halloween sound',
+    },
+    navidad: {
+      banner: 'Merry Christmas: we’re waiting for you at Los Bellvís',
+      noche: 'Christmas spirit',
+      celebrar: 'Come and celebrate',
     },
     pie: {
       sub: 'Bar · Benissuera, Valencia',

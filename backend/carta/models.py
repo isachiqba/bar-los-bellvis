@@ -27,6 +27,7 @@ class Producto(models.Model):
     )
     orden = models.PositiveIntegerField(default=0)
     disponible = models.BooleanField(default=True)
+    imagen = models.ImageField(upload_to='carta/', blank=True)
 
     class Meta:
         ordering = ['orden', 'nombre']

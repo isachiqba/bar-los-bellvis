@@ -2,6 +2,7 @@
 import { bar, whatsappUrl } from '../bar'
 import { idioma, t, tr } from '../i18n'
 import { icono } from '../halloween'
+import { icono as iconoNavidad } from '../navidad'
 
 // Mensaje para WhatsApp: siempre en castellano, que es lo que lee el bar
 function enlaceInfo(servicio) {
@@ -49,7 +50,9 @@ const iconos = {
   <section id="servicios" class="seccion">
     <div class="contenedor">
       <header v-reveal class="seccion__cabecera">
-        <p class="antetitulo">{{ t('servicios.antetitulo') }}{{ icono('👻') }}</p>
+        <p class="antetitulo">
+          {{ t('servicios.antetitulo') }}{{ icono('👻') }}{{ iconoNavidad('🎄') }}
+        </p>
         <h2>
           {{ t('servicios.titulo')[0] }} <span class="dorado">{{ t('servicios.titulo')[1] }}</span>
         </h2>

@@ -1,5 +1,78 @@
 [
   {
+    "id": 8,
+    "nombre": "Carta de Cenas",
+    "nombre_en": "Dinner Menu",
+    "productos": [
+      {
+        "id": 39,
+        "nombre": "Costilla Ribs entera con patatas fritas",
+        "nombre_en": "Whole pork ribs with fries",
+        "descripcion": "",
+        "descripcion_en": "",
+        "precio": "18.00",
+        "precio_medio": null,
+        "disponible": true,
+        "imagen": "/media/carta/costilla-ribs-patatas.jpg"
+      },
+      {
+        "id": 40,
+        "nombre": "Pierna de cabrito con verduras salteado",
+        "nombre_en": "Goat leg with sautéed vegetables",
+        "descripcion": "",
+        "descripcion_en": "",
+        "precio": "25.00",
+        "precio_medio": null,
+        "disponible": true,
+        "imagen": "/media/carta/cabrito-verduras.jpg"
+      },
+      {
+        "id": 41,
+        "nombre": "Costilla de vacuno",
+        "nombre_en": "Beef ribs",
+        "descripcion": "",
+        "descripcion_en": "",
+        "precio": "18.00",
+        "precio_medio": null,
+        "disponible": true,
+        "imagen": "/media/carta/costilla-vacuno.jpg"
+      },
+      {
+        "id": 42,
+        "nombre": "Sepia a la plancha",
+        "nombre_en": "Grilled cuttlefish",
+        "descripcion": "",
+        "descripcion_en": "",
+        "precio": "15.00",
+        "precio_medio": null,
+        "disponible": true,
+        "imagen": "/media/carta/sepia-plancha.jpg"
+      },
+      {
+        "id": 43,
+        "nombre": "Calamar a la plancha",
+        "nombre_en": "Grilled squid",
+        "descripcion": "",
+        "descripcion_en": "",
+        "precio": "12.00",
+        "precio_medio": null,
+        "disponible": true,
+        "imagen": "/media/carta/calamar-plancha.jpg"
+      },
+      {
+        "id": 44,
+        "nombre": "Chipirones a la plancha",
+        "nombre_en": "Grilled baby squid",
+        "descripcion": "",
+        "descripcion_en": "",
+        "precio": "10.00",
+        "precio_medio": null,
+        "disponible": true,
+        "imagen": "/media/carta/chipirones-plancha.jpg"
+      }
+    ]
+  },
+  {
     "id": 1,
     "nombre": "Bocadillos",
     "nombre_en": "Baguette sandwiches",
@@ -12,7 +85,8 @@
         "descripcion_en": "French omelette, Serrano ham and a drizzle of olive oil.",
         "precio": "7.00",
         "precio_medio": "6.50",
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 2,
@@ -22,7 +96,8 @@
         "descripcion_en": "Beef, lettuce, tomato, ham, egg and mayonnaise.",
         "precio": "7.00",
         "precio_medio": "6.50",
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 3,
@@ -32,7 +107,8 @@
         "descripcion_en": "Pork loin, fresh tomato and melted cheese.",
         "precio": "7.00",
         "precio_medio": "6.50",
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 4,
@@ -42,7 +118,8 @@
         "descripcion_en": "Ham, chorizo, salchichón and cheese.",
         "precio": "7.00",
         "precio_medio": "6.50",
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 5,
@@ -52,7 +129,8 @@
         "descripcion_en": "Chicken, tomato, lettuce and cheese.",
         "precio": "7.00",
         "precio_medio": "6.50",
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 6,
@@ -62,7 +140,8 @@
         "descripcion_en": "Chicken breast, tomato and melted cheese.",
         "precio": "7.00",
         "precio_medio": "6.50",
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 7,
@@ -72,7 +151,8 @@
         "descripcion_en": "Battered squid rings, chopped tomato and onion, and mayonnaise.",
         "precio": "7.00",
         "precio_medio": "6.50",
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       }
     ]
   },
@@ -89,7 +169,8 @@
         "descripcion_en": "",
         "precio": "3.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 9,
@@ -99,7 +180,8 @@
         "descripcion_en": "Fried potatoes with spicy sauce.",
         "precio": "6.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 10,
@@ -109,7 +191,8 @@
         "descripcion_en": "Potato salad with tuna and mayonnaise.",
         "precio": "6.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 11,
@@ -119,7 +202,8 @@
         "descripcion_en": "",
         "precio": "7.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 12,
@@ -129,7 +213,8 @@
         "descripcion_en": "Crispy fried pork belly.",
         "precio": "8.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       }
     ]
   },
@@ -146,7 +231,8 @@
         "descripcion_en": "",
         "precio": "8.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 14,
@@ -156,7 +242,8 @@
         "descripcion_en": "",
         "precio": "9.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 15,
@@ -166,7 +253,8 @@
         "descripcion_en": "",
         "precio": "9.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 16,
@@ -176,7 +264,8 @@
         "descripcion_en": "",
         "precio": "9.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       }
     ]
   },
@@ -193,7 +282,8 @@
         "descripcion_en": "",
         "precio": "9.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 18,
@@ -203,7 +293,8 @@
         "descripcion_en": "",
         "precio": "9.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 19,
@@ -213,7 +304,8 @@
         "descripcion_en": "Tender grilled baby squid with garlic, parsley and lemon.",
         "precio": "10.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 20,
@@ -223,7 +315,8 @@
         "descripcion_en": "Whole grilled squid with garlic, parsley and lemon.",
         "precio": "12.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       }
     ]
   },
@@ -240,7 +333,8 @@
         "descripcion_en": "",
         "precio": "8.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 22,
@@ -250,7 +344,8 @@
         "descripcion_en": "",
         "precio": "8.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 23,
@@ -260,7 +355,8 @@
         "descripcion_en": "",
         "precio": "10.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       }
     ]
   },
@@ -277,7 +373,8 @@
         "descripcion_en": "",
         "precio": "1.20",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 25,
@@ -287,7 +384,8 @@
         "descripcion_en": "Espresso with a dash of milk.",
         "precio": "1.40",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 26,
@@ -297,7 +395,8 @@
         "descripcion_en": "",
         "precio": "1.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 27,
@@ -307,7 +406,8 @@
         "descripcion_en": "Espresso with condensed milk.",
         "precio": "1.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 28,
@@ -317,7 +417,8 @@
         "descripcion_en": "Coffee with a shot of liqueur.",
         "precio": "2.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 29,
@@ -327,7 +428,8 @@
         "descripcion_en": "Valencian coffee with flambéed rum, sugar, lemon peel and cinnamon.",
         "precio": "2.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 30,
@@ -337,7 +439,8 @@
         "descripcion_en": "Plant-based milk, ice, decaf, etc.",
         "precio": "0.50",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       }
     ]
   },
@@ -354,7 +457,8 @@
         "descripcion_en": "Draught beer, 30 cl.",
         "precio": "2.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 32,
@@ -364,7 +468,8 @@
         "descripcion_en": "Draught beer, 40 cl.",
         "precio": "3.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 33,
@@ -374,7 +479,8 @@
         "descripcion_en": "Bottle.",
         "precio": "2.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 34,
@@ -384,7 +490,8 @@
         "descripcion_en": "Alcohol-free, bottle.",
         "precio": "2.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 35,
@@ -394,7 +501,8 @@
         "descripcion_en": "Alcohol-free toasted beer, bottle.",
         "precio": "2.10",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 36,
@@ -404,7 +512,8 @@
         "descripcion_en": "Beer with lemon, 33 cl.",
         "precio": "2.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 37,
@@ -414,7 +523,8 @@
         "descripcion_en": "",
         "precio": "1.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       },
       {
         "id": 38,
@@ -424,7 +534,8 @@
         "descripcion_en": "",
         "precio": "2.00",
         "precio_medio": null,
-        "disponible": true
+        "disponible": true,
+        "imagen": null
       }
     ]
   }

@@ -1,5 +1,6 @@
 <script setup>
 import { computed } from 'vue'
+import GuirnaldaNavidad from '../components/GuirnaldaNavidad.vue'
 import GuirnaldaTelaranas from '../components/GuirnaldaTelaranas.vue'
 import SeccionCarta from '../components/SeccionCarta.vue'
 import SeccionGaleria from '../components/SeccionGaleria.vue'
@@ -7,6 +8,7 @@ import SeccionServicios from '../components/SeccionServicios.vue'
 import SeccionVisita from '../components/SeccionVisita.vue'
 import { bar, estadoHoy } from '../bar'
 import { esHalloween } from '../halloween'
+import { esNavidad } from '../navidad'
 import { localeIntl, t } from '../i18n'
 
 const hoy = estadoHoy()
@@ -67,11 +69,16 @@ const microfono = [
 
       <!-- Halloween: guirnalda de telarañas en el borde de arriba (solo en temporada) -->
       <GuirnaldaTelaranas v-if="esHalloween" />
+      <!-- Navidad: guirnalda de lucecitas en el borde de arriba (solo en temporada) -->
+      <GuirnaldaNavidad v-if="esNavidad" />
 
       <div class="contenedor portada__rejilla">
         <div class="portada__texto">
           <p v-if="esHalloween" class="insignia insignia--halloween entrada">
             🎃 {{ t('halloween.banner') }}
+          </p>
+          <p v-else-if="esNavidad" class="insignia insignia--navidad entrada">
+            🎄 {{ t('navidad.banner') }}
           </p>
           <p v-else class="insignia entrada">
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -129,6 +136,14 @@ const microfono = [
           >
             <p class="flotante__etiqueta">👻 {{ t('halloween.noche') }}</p>
             <p class="flotante__texto">{{ t('halloween.celebrar') }} →</p>
+          </a>
+          <a
+            v-else-if="esNavidad"
+            href="#reservas"
+            class="flotante flotante--arriba flotante--navidad"
+          >
+            <p class="flotante__etiqueta">🎁 {{ t('navidad.noche') }}</p>
+            <p class="flotante__texto">{{ t('navidad.celebrar') }} →</p>
           </a>
           <div v-else class="flotante flotante--arriba">
             <p class="flotante__etiqueta">
@@ -257,6 +272,29 @@ const microfono = [
 
 .flotante--halloween:hover {
   border-color: #f0a052;
+}
+
+/* Navidad: toques en rojo y verde sin cambiar el estilo del bar */
+.insignia--navidad {
+  font-size: 0.85rem;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  border-color: rgb(194 59 59 / 0.5);
+  background: rgb(47 110 79 / 0.18);
+  color: #e8a6a0;
+}
+
+.flotante--navidad {
+  border-color: rgb(47 110 79 / 0.5);
+  color: var(--color-texto);
+}
+
+.flotante--navidad .flotante__etiqueta {
+  color: #7fcf9e;
+}
+
+.flotante--navidad:hover {
+  border-color: #4caf6e;
 }
 
 .insignia svg,
@@ -545,7 +583,8 @@ const microfono = [
     font-size: 0.7rem;
   }
 
-  .insignia--halloween {
+  .insignia--halloween,
+  .insignia--navidad {
     font-size: 0.75rem;
   }
 

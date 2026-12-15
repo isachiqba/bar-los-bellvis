@@ -3,6 +3,7 @@ import { computed, onMounted, ref } from 'vue'
 import { campo, localeIntl, t } from '../i18n'
 import { urlDatos } from '../datos'
 import { icono } from '../halloween'
+import { icono as iconoNavidad } from '../navidad'
 
 const categorias = ref([])
 const activa = ref(null)
@@ -32,7 +33,7 @@ onMounted(async () => {
   <section id="carta" class="seccion seccion--alt">
     <div class="contenedor">
       <header v-reveal class="seccion__cabecera">
-        <p class="antetitulo">{{ t('carta.antetitulo') }}{{ icono('🎃') }}</p>
+        <p class="antetitulo">{{ t('carta.antetitulo') }}{{ icono('🎃') }}{{ iconoNavidad('🎁') }}</p>
         <h2>
           {{ t('carta.titulo')[0] }} <span class="dorado">{{ t('carta.titulo')[1] }}</span>
           {{ t('carta.titulo')[2] }}
@@ -66,6 +67,13 @@ onMounted(async () => {
             class="plato cristal entrada"
             :style="{ animationDelay: `${i * 60}ms` }"
           >
+            <img
+              v-if="producto.imagen"
+              :src="producto.imagen"
+              :alt="campo(producto, 'nombre')"
+              class="plato__foto"
+              loading="lazy"
+            />
             <div class="plato__fila">
               <h3>{{ campo(producto, 'nombre') }}</h3>
               <span v-if="!producto.precio_medio" class="plato__precio">
@@ -139,6 +147,7 @@ onMounted(async () => {
 .plato {
   padding: 1.5rem;
   border-radius: 1rem;
+  overflow: hidden;
   transition:
     border-color 0.3s,
     transform 0.3s;
@@ -147,6 +156,19 @@ onMounted(async () => {
 .plato:hover {
   border-color: rgb(212 168 67 / 0.45);
   transform: translateY(-4px);
+}
+
+.plato__foto {
+  display: block;
+  width: calc(100% + 3rem);
+  aspect-ratio: 4 / 3;
+  margin: -1.5rem -1.5rem 1rem;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.plato:hover .plato__foto {
+  transform: scale(1.05);
 }
 
 .plato__fila {
