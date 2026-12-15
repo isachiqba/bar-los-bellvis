@@ -67,18 +67,13 @@ export const bar = {
     {
       etiqueta: { es: 'Martes, miércoles y jueves', en: 'Tuesday, Wednesday & Thursday' },
       dias: [2, 3, 4],
-      turnos: ['8:30 – 14:00', '18:30 – 21:00'],
+      turnos: ['8:30 – 14:00'],
     },
     { etiqueta: { es: 'Lunes', en: 'Monday' }, dias: [1], turnos: [] },
     {
-      etiqueta: { es: 'Viernes y sábado', en: 'Friday & Saturday' },
-      dias: [5, 6],
-      turnos: ['8:30 – 14:00', '18:30 – 23:00'],
-    },
-    {
-      etiqueta: { es: 'Domingo', en: 'Sunday' },
-      dias: [0],
-      turnos: ['8:30 – 15:00'],
+      etiqueta: { es: 'Viernes, sábado y domingo', en: 'Friday, Saturday & Sunday' },
+      dias: [5, 6, 0],
+      turnos: ['8:30 – 14:00', '18:00 – 00:00'],
     },
   ],
 }
@@ -98,12 +93,18 @@ const aMinutos = (hora) => {
 
 const aHora = (minutos) => `${Math.floor(minutos / 60)}:${String(minutos % 60).padStart(2, '0')}`
 
+// Límites de un turno en minutos; un cierre a las 00:00 se trata como medianoche (1440)
+const limitesTurno = (turno) => {
+  const [desde, hasta] = turno.split(' – ').map(aMinutos)
+  return [desde, hasta === 0 ? 24 * 60 : hasta]
+}
+
 // Horario del día de `fecha` y si en ese momento está abierto
 export function estadoHoy(fecha = new Date()) {
   const tramo = bar.horario.find((t) => t.dias.includes(fecha.getDay()))
   const ahora = fecha.getHours() * 60 + fecha.getMinutes()
   const abierto = tramo.turnos.some((turno) => {
-    const [desde, hasta] = turno.split(' – ').map(aMinutos)
+    const [desde, hasta] = limitesTurno(turno)
     return ahora >= desde && ahora < hasta
   })
   return { turnos: tramo.turnos, abierto }
@@ -113,7 +114,7 @@ export function estadoHoy(fecha = new Date()) {
 export function horasReserva(fecha) {
   const tramo = bar.horario.find((t) => t.dias.includes(fecha.getDay()))
   return tramo.turnos.flatMap((turno) => {
-    const [desde, hasta] = turno.split(' – ').map(aMinutos)
+    const [desde, hasta] = limitesTurno(turno)
     const horas = []
     for (let m = desde; m <= hasta - 60; m += 30) horas.push(aHora(m))
     return horas
